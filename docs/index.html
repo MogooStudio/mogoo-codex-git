@@ -166,8 +166,8 @@
 <span x-text="mode==='agent'?'复制后发给 Codex':'在终端运行'">复制后发给 Codex</span>
 <button class="copy-btn" @click="copy()" :disabled="copying" x-text="status" aria-live="polite">复制</button>
 </div>
-<p class="agent-copy" id="install-agent" role="tabpanel" aria-labelledby="agent-tab" x-show="mode==='agent'" x-text="agent">请从 mogoo-codex-plugin 市场安装 mogoo-codex-git 插件，市场地址：https://gitee.com/mogoo/mogoo-codex-next-release.git</p>
-<pre id="install-terminal" role="tabpanel" aria-labelledby="terminal-tab" x-show="mode==='terminal'" x-cloak x-text="command">codex plugin marketplace add https://gitee.com/mogoo/mogoo-codex-next-release.git --ref main --json
+<p class="agent-copy" id="install-agent" role="tabpanel" aria-labelledby="agent-tab" x-show="mode==='agent'" x-text="agent">请从 mogoo-codex-plugin 市场安装 mogoo-codex-git 插件，市场地址：https://github.com/MogooStudio/mogoo-codex-plugin.git</p>
+<pre id="install-terminal" role="tabpanel" aria-labelledby="terminal-tab" x-show="mode==='terminal'" x-cloak x-text="command">codex plugin marketplace add https://github.com/MogooStudio/mogoo-codex-plugin.git --ref main --json
 codex plugin add mogoo-codex-git@mogoo-codex-plugin --json</pre>
 </div>
 <p class="usage">Windows 已验证，macOS / Linux 待验证。插件未出现时，新开聊天或重启 Codex。</p>

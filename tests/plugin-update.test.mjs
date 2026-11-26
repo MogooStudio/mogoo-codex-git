@@ -34,7 +34,7 @@ async function fixture(t, marketplace = name) {
 }
 
 const sharedMarketplace = 'mogoo-codex-plugin';
-const sharedSource = 'https://gitee.com/mogoo/mogoo-codex-next-release.git';
+const sharedSource = 'https://github.com/MogooStudio/mogoo-codex-plugin.git';
 
 async function sharedFixture(t) {
   const result = await fixture(t, sharedMarketplace);
